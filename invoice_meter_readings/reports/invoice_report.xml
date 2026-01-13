@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="report_invoice_document_meter_readings"
+              inherit_id="account.report_invoice_document">
+
+        <!-- Header -->
+        <xpath expr="//table[@class='table table-sm o_main_table']/thead/tr" position="inside">
+            <th>Previous</th>
+            <th>New</th>
+            <th>Actual</th>
+        </xpath>
+
+        <!-- Lines -->
+        <xpath expr="//table[@class='table table-sm o_main_table']/tbody/tr" position="inside">
+            <td>
+                <span t-field="line.previous_reading"/>
+            </td>
+            <td>
+                <span t-field="line.new_reading"/>
+            </td>
+            <td>
+                <span t-field="line.actual_reading"/>
+            </td>
+        </xpath>
+
+    </template>
+
+</odoo>
