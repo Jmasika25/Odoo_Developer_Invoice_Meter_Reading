@@ -27,4 +27,5 @@ This module extends Odoo's Accounting module to add meter reading functionality 
 ## Assumptions
 
 ⦁	One meter per product per customer
+
 ⦁	Uses last posted invoice only
